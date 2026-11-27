@@ -1,0 +1,356 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1360" viewBox="0 0 1800 1360" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo','Noto Sans CJK JP','IPAGothic',sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<style>text{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}</style>
+<rect width="1800" height="1360" fill="#ffffff"/>
+<text x="40" y="52" font-size="34" text-anchor="start" font-weight="bold" fill="#222" >ロケットのおもちゃ　結線図（配線図）</text>
+<text x="40" y="88" font-size="17" text-anchor="start" font-weight="normal" fill="#555" >XIAO RP2040 ／ DFPlayer Mini ／ PL9823-F8 ×4 ／ スピーカー ／ 押しボタン ／ 電池（単4×3）＋スライドスイッチ　（firmware/rocket_toy/rocket_toy.ino に対応）</text>
+<path d="M40,122 L74,122" fill="none" stroke="#d32f2f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="82" y="128" font-size="16" text-anchor="start" font-weight="normal" fill="#222" >5V（＋）</text>
+<path d="M179,122 L213,122" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="221" y="128" font-size="16" text-anchor="start" font-weight="normal" fill="#222" >GND（−）</text>
+<path d="M333,122 L367,122" fill="none" stroke="#ef6c00" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="375" y="128" font-size="16" text-anchor="start" font-weight="normal" fill="#222" >D6→RX（送信）</text>
+<path d="M532,122 L566,122" fill="none" stroke="#2e7d32" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="574" y="128" font-size="16" text-anchor="start" font-weight="normal" fill="#222" >TX→D7（受信）</text>
+<path d="M731,122 L765,122" fill="none" stroke="#7b1fa2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="773" y="128" font-size="16" text-anchor="start" font-weight="normal" fill="#222" >BUSY→D3</text>
+<path d="M900,122 L934,122" fill="none" stroke="#1565c0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="942" y="128" font-size="16" text-anchor="start" font-weight="normal" fill="#222" >LED信号</text>
+<path d="M1039,122 L1073,122" fill="none" stroke="#00838f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1081" y="128" font-size="16" text-anchor="start" font-weight="normal" fill="#222" >ボタン</text>
+<path d="M1148,122 L1182,122" fill="none" stroke="#6d4c41" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1190" y="128" font-size="16" text-anchor="start" font-weight="normal" fill="#222" >スピーカー</text>
+<circle cx="1297" cy="122" r="7" fill="#222"/>
+<text x="1311" y="128" font-size="16" text-anchor="start" font-weight="normal" fill="#222" >＝つながっている点</text>
+<path d="M1467,122 h10 a10,10 0 0 1 20,0 h10" fill="none" stroke="#222" stroke-width="3"/>
+<text x="1515" y="128" font-size="16" text-anchor="start" font-weight="normal" fill="#222" >＝交差しているだけ（つながない）</text>
+<path d="M150,210 L1250,210 L1250,860" fill="none" stroke="#d32f2f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="198" font-size="17" text-anchor="start" font-weight="bold" fill="#d32f2f" >5V（＋）ライン　電源スイッチを入れると電池の＋がここに来る</text>
+<path d="M60,760 L1200,760" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1195" y="786" font-size="17" text-anchor="end" font-weight="bold" fill="#222222" >GND（−）ライン　すべてのGNDをここに集める</text>
+<rect x="80" y="450" width="130" height="190" rx="10" fill="#fff8e1" stroke="#8d6e63" stroke-width="3"/>
+<rect x="105" y="470" width="80" height="40" rx="6" fill="#ffd54f" stroke="#8d6e63" stroke-width="2"/>
+<text x="145" y="497" font-size="15" text-anchor="middle" font-weight="normal" fill="#222" >単4</text>
+<rect x="105" y="525" width="80" height="40" rx="6" fill="#ffd54f" stroke="#8d6e63" stroke-width="2"/>
+<text x="145" y="552" font-size="15" text-anchor="middle" font-weight="normal" fill="#222" >単4</text>
+<rect x="105" y="580" width="80" height="40" rx="6" fill="#ffd54f" stroke="#8d6e63" stroke-width="2"/>
+<text x="145" y="607" font-size="15" text-anchor="middle" font-weight="normal" fill="#222" >単4</text>
+<text x="160" y="664" font-size="16" text-anchor="middle" font-weight="bold" fill="#222" >電池ボックス</text>
+<text x="160" y="684" font-size="13" text-anchor="middle" font-weight="normal" fill="#555" >BH-431-1A150</text>
+<text x="160" y="702" font-size="13" text-anchor="middle" font-weight="normal" fill="#555" >単4×3＝約4.5V</text>
+<path d="M140,450 L140,385" fill="none" stroke="#c62828" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="132" y="440" font-size="15" text-anchor="end" font-weight="bold" fill="#c62828" >赤線（＋）</text>
+<path d="M100,640 L100,760" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="110" y="748" font-size="15" text-anchor="start" font-weight="bold" fill="#222222" >黒線（−）</text>
+<circle cx="100" cy="760" r="7" fill="#222222"/>
+<rect x="95" y="290" width="110" height="50" rx="6" fill="#eceff1" stroke="#546e7a" stroke-width="3"/>
+<rect x="115" y="302" width="30" height="26" rx="3" fill="#546e7a"/>
+<text x="150" y="260" font-size="16" text-anchor="middle" font-weight="bold" fill="#222" >電源スイッチ</text>
+<text x="150" y="280" font-size="12" text-anchor="middle" font-weight="normal" fill="#555" >SS-12D00-G5</text>
+<path d="M115,340 L115,365" fill="none" stroke="#78909c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="115" cy="365" r="5" fill="#fff" stroke="#546e7a" stroke-width="2.5"/>
+<path d="M150,340 L150,365" fill="none" stroke="#78909c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="150" cy="365" r="5" fill="#fff" stroke="#546e7a" stroke-width="2.5"/>
+<path d="M185,340 L185,365" fill="none" stroke="#78909c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="185" cy="365" r="5" fill="#fff" stroke="#546e7a" stroke-width="2.5"/>
+<text x="160" y="396" font-size="12" text-anchor="start" font-weight="normal" fill="#555" >中央＝電池の＋</text>
+<text x="160" y="412" font-size="12" text-anchor="start" font-weight="normal" fill="#555" >端の1本＝5Vへ</text>
+<text x="160" y="428" font-size="12" text-anchor="start" font-weight="normal" fill="#c62828" >残りの端は空き</text>
+<path d="M140,385 L150,385 L150,365" fill="none" stroke="#c62828" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M115,365 L115,358" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M115,352 L115,352" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M115,365 L75,365 L75,210 L150,210" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M265,210 L265,440" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="265" cy="210" r="7" fill="#d32f2f"/>
+<rect x="243" y="440" width="44" height="78" rx="8" fill="#263238" stroke="#111" stroke-width="2"/>
+<rect x="273" y="440" width="12" height="78" fill="#90a4ae"/>
+<text x="254" y="470" font-size="18" text-anchor="middle" font-weight="bold" fill="#fff" >＋</text>
+<text x="279" y="500" font-size="18" text-anchor="middle" font-weight="bold" fill="#263238" >−</text>
+<path d="M265,518 L265,760" fill="none" stroke="#222222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="265" cy="760" r="7" fill="#222222"/>
+<text x="275" y="545" font-size="16" text-anchor="start" font-weight="bold" fill="#222" >470µF</text>
+<text x="275" y="564" font-size="12" text-anchor="start" font-weight="normal" fill="#555" >電解</text>
+<text x="275" y="580" font-size="12" text-anchor="start" font-weight="normal" fill="#555" >コンデンサ</text>
+<text x="275" y="600" font-size="12" text-anchor="start" font-weight="normal" fill="#d32f2f" >長い足＝＋</text>
+<text x="275" y="616" font-size="12" text-anchor="start" font-weight="normal" fill="#222222" >帯の側＝−</text>
+<rect x="350" y="290" width="200" height="380" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="3"/>
+<rect x="420" y="276" width="60" height="24" rx="5" fill="#b0bec5" stroke="#546e7a" stroke-width="2"/>
+<text x="450" y="320" font-size="13" text-anchor="middle" font-weight="normal" fill="#546e7a" >USB</text>
+<text x="450" y="465" font-size="18" text-anchor="middle" font-weight="bold" fill="#1b5e20" >Seeed</text>
+<text x="450" y="490" font-size="26" text-anchor="middle" font-weight="bold" fill="#1b5e20" >XIAO</text>
+<text x="450" y="518" font-size="20" text-anchor="middle" font-weight="bold" fill="#1b5e20" >RP2040</text>
+<text x="450" y="545" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" >（マイコン）</text>
+<path d="M390,210 L390,290" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="390" cy="210" r="7" fill="#d32f2f"/>
+<circle cx="390" cy="310" r="5" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/>
+<text x="402" y="316" font-size="16" text-anchor="start" font-weight="bold" fill="#d32f2f" >5V</text>
+<path d="M390,670 L390,760" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="390" cy="760" r="7" fill="#222222"/>
+<circle cx="390" cy="650" r="5" fill="#fff" stroke="#222222" stroke-width="2.5"/>
+<text x="402" y="656" font-size="16" text-anchor="start" font-weight="bold" fill="#222" >GND</text>
+<circle cx="550" cy="360" r="5" fill="#fff" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="538" y="366" font-size="16" text-anchor="end" font-weight="bold" fill="#1b5e20" >D6（TX）</text>
+<circle cx="550" cy="440" r="5" fill="#fff" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="538" y="446" font-size="16" text-anchor="end" font-weight="bold" fill="#1b5e20" >D7（RX）</text>
+<circle cx="550" cy="520" r="5" fill="#fff" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="538" y="526" font-size="16" text-anchor="end" font-weight="bold" fill="#1b5e20" >D3</text>
+<circle cx="550" cy="590" r="5" fill="#fff" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="538" y="596" font-size="16" text-anchor="end" font-weight="bold" fill="#1b5e20" >D2</text>
+<circle cx="550" cy="645" r="5" fill="#fff" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="538" y="651" font-size="16" text-anchor="end" font-weight="bold" fill="#1b5e20" >D1</text>
+<rect x="840" y="290" width="200" height="330" rx="10" fill="#e3f2fd" stroke="#1565c0" stroke-width="3"/>
+<text x="940" y="440" font-size="22" text-anchor="middle" font-weight="bold" fill="#0d47a1" >DFPlayer</text>
+<text x="940" y="466" font-size="22" text-anchor="middle" font-weight="bold" fill="#0d47a1" >Mini</text>
+<text x="940" y="490" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" >（MP3再生）</text>
+<rect x="895" y="515" width="90" height="60" rx="4" fill="#cfd8dc" stroke="#78909c" stroke-width="2"/>
+<text x="940" y="542" font-size="14" text-anchor="middle" font-weight="normal" fill="#37474f" >microSD</text>
+<text x="940" y="562" font-size="13" text-anchor="middle" font-weight="normal" fill="#37474f" >/mp3/</text>
+<path d="M880,210 L880,290" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="880" cy="210" r="7" fill="#d32f2f"/>
+<circle cx="880" cy="310" r="5" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/>
+<text x="892" y="316" font-size="16" text-anchor="start" font-weight="bold" fill="#d32f2f" >VCC</text>
+<path d="M880,620 L880,760" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="880" cy="760" r="7" fill="#222222"/>
+<circle cx="880" cy="600" r="5" fill="#fff" stroke="#222222" stroke-width="2.5"/>
+<text x="892" y="606" font-size="16" text-anchor="start" font-weight="bold" fill="#222" >GND</text>
+<circle cx="840" cy="360" r="5" fill="#fff" stroke="#1565c0" stroke-width="2.5"/>
+<text x="852" y="366" font-size="16" text-anchor="start" font-weight="bold" fill="#0d47a1" >RX</text>
+<circle cx="840" cy="440" r="5" fill="#fff" stroke="#1565c0" stroke-width="2.5"/>
+<text x="852" y="446" font-size="16" text-anchor="start" font-weight="bold" fill="#0d47a1" >TX</text>
+<circle cx="840" cy="520" r="5" fill="#fff" stroke="#1565c0" stroke-width="2.5"/>
+<text x="852" y="526" font-size="16" text-anchor="start" font-weight="bold" fill="#0d47a1" >BUSY</text>
+<circle cx="1040" cy="400" r="5" fill="#fff" stroke="#1565c0" stroke-width="2.5"/>
+<text x="1028" y="406" font-size="16" text-anchor="end" font-weight="bold" fill="#0d47a1" >SPK1</text>
+<circle cx="1040" cy="480" r="5" fill="#fff" stroke="#1565c0" stroke-width="2.5"/>
+<text x="1028" y="486" font-size="16" text-anchor="end" font-weight="bold" fill="#0d47a1" >SPK2</text>
+<path d="M550,360 L660.0,360" fill="none" stroke="#ef6c00" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730.0,360 L840,360" fill="none" stroke="#ef6c00" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="660.0" y="347" width="70" height="26" rx="11" fill="#f3e0b5" stroke="#8d6e63" stroke-width="2"/>
+<rect x="674.0" y="347" width="7" height="26" fill="#6d4c41"/>
+<rect x="687.0" y="347" width="7" height="26" fill="#111"/>
+<rect x="700.0" y="347" width="7" height="26" fill="#e53935"/>
+<rect x="719.0" y="347" width="7" height="26" fill="#c9a227"/>
+<text x="695.0" y="340" font-size="17" text-anchor="middle" font-weight="bold" fill="#5d4037" >1kΩ</text>
+<path d="M550,440 L840,440" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M550,520 L660.0,520" fill="none" stroke="#7b1fa2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730.0,520 L840,520" fill="none" stroke="#7b1fa2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="660.0" y="507" width="70" height="26" rx="11" fill="#f3e0b5" stroke="#8d6e63" stroke-width="2"/>
+<rect x="674.0" y="507" width="7" height="26" fill="#6d4c41"/>
+<rect x="687.0" y="507" width="7" height="26" fill="#111"/>
+<rect x="700.0" y="507" width="7" height="26" fill="#e53935"/>
+<rect x="719.0" y="507" width="7" height="26" fill="#c9a227"/>
+<text x="695.0" y="500" font-size="17" text-anchor="middle" font-weight="bold" fill="#5d4037" >1kΩ</text>
+<circle cx="550" cy="360" r="5" fill="#fff" stroke="#ef6c00" stroke-width="2.5"/>
+<circle cx="840" cy="360" r="5" fill="#fff" stroke="#ef6c00" stroke-width="2.5"/>
+<circle cx="550" cy="440" r="5" fill="#fff" stroke="#2e7d32" stroke-width="2.5"/>
+<circle cx="840" cy="440" r="5" fill="#fff" stroke="#2e7d32" stroke-width="2.5"/>
+<circle cx="550" cy="520" r="5" fill="#fff" stroke="#7b1fa2" stroke-width="2.5"/>
+<circle cx="840" cy="520" r="5" fill="#fff" stroke="#7b1fa2" stroke-width="2.5"/>
+<text x="695.0" y="430" font-size="14" text-anchor="middle" font-weight="normal" fill="#2e7d32" >抵抗なしで直結</text>
+<text x="695.0" y="392" font-size="13" text-anchor="middle" font-weight="normal" fill="#ef6c00" >送信：D6 → RX（TXとRXは交差させる）</text>
+<text x="695.0" y="552" font-size="13" text-anchor="middle" font-weight="normal" fill="#7b1fa2" >再生中の合図：BUSY → D3</text>
+<rect x="1110" y="405" width="30" height="70" fill="#bcaaa4" stroke="#6d4c41" stroke-width="3"/>
+<path d="M1140,405 L1185,370 L1185,510 L1140,475 Z" fill="#d7ccc8" stroke="#6d4c41" stroke-width="3"/>
+<path d="M1040,400 L1110,415" fill="none" stroke="#6d4c41" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1040,480 L1110,465" fill="none" stroke="#6d4c41" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1148" y="360" font-size="17" text-anchor="middle" font-weight="bold" fill="#222" >スピーカー</text>
+<text x="1148" y="535" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" >φ28 8Ω</text>
+<text x="1148" y="555" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" >線の向きは</text>
+<text x="1148" y="573" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" >どちらでもよい</text>
+<text x="1148" y="593" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" >線は約15cm</text>
+<path d="M550,590 L615.0,590" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M685.0,590 L750,590" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="615.0" y="577" width="70" height="26" rx="11" fill="#f3e0b5" stroke="#8d6e63" stroke-width="2"/>
+<rect x="629.0" y="577" width="7" height="26" fill="#f57c00"/>
+<rect x="642.0" y="577" width="7" height="26" fill="#f57c00"/>
+<rect x="655.0" y="577" width="7" height="26" fill="#6d4c41"/>
+<rect x="674.0" y="577" width="7" height="26" fill="#c9a227"/>
+<text x="650.0" y="570" font-size="17" text-anchor="middle" font-weight="bold" fill="#5d4037" >330Ω</text>
+<circle cx="550" cy="590" r="5" fill="#fff" stroke="#1565c0" stroke-width="2.5"/>
+<path d="M750,590 L790,590 L790,748 A12,12 0 0 1 790,772 L790,820 L175,820 L175,1060 L220,1060" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="596" font-size="1" text-anchor="start" font-weight="normal" fill="#222" ></text>
+<path d="M550,645 L640,645 L640,680" fill="none" stroke="#00838f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="550" cy="645" r="5" fill="#fff" stroke="#00838f" stroke-width="2.5"/>
+<path d="M640,712 L640,760" fill="none" stroke="#222222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="640" cy="760" r="7" fill="#222222"/>
+<circle cx="640" cy="680" r="5" fill="#fff" stroke="#00838f" stroke-width="3"/>
+<circle cx="640" cy="712" r="5" fill="#fff" stroke="#222222" stroke-width="3"/>
+<path d="M618,671 L618,721" stroke="#455a64" stroke-width="4"/>
+<path d="M618,696 L600,696" stroke="#455a64" stroke-width="4"/>
+<rect x="588" y="686" width="12" height="20" rx="3" fill="#455a64"/>
+<text x="652" y="684" font-size="14" text-anchor="start" font-weight="bold" fill="#00838f" >NO</text>
+<text x="652" y="717" font-size="14" text-anchor="start" font-weight="bold" fill="#222" >C</text>
+<text x="686" y="684" font-size="14" text-anchor="start" font-weight="bold" fill="#222" >押しボタン</text>
+<text x="686" y="702" font-size="12" text-anchor="start" font-weight="normal" fill="#555" >NOとCを使う</text>
+<text x="686" y="718" font-size="12" text-anchor="start" font-weight="normal" fill="#c62828" >NCは使わない</text>
+<path d="M1250,860 L1250,880 L275,880" fill="none" stroke="#d32f2f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1240" y="868" font-size="15" text-anchor="end" font-weight="bold" fill="#d32f2f" >5V（上の5Vラインから）</text>
+<path d="M60,760 L60,1260 L1150,1260" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="60" cy="760" r="7" fill="#222222"/>
+<text x="80" y="1288" font-size="15" text-anchor="start" font-weight="bold" fill="#222222" >GND（上のGNDラインから）</text>
+<rect x="220" y="995" width="120" height="130" rx="10" fill="#fff3e0" stroke="#ef6c00" stroke-width="3"/>
+<circle cx="280" cy="1039" r="18" fill="#ffcc80" stroke="#ef6c00" stroke-width="2"/>
+<text x="280" y="1045" font-size="18" text-anchor="middle" font-weight="bold" fill="#ef6c00" >1</text>
+<text x="280" y="1077" font-size="14" text-anchor="middle" font-weight="bold" fill="#222" >炎LED1</text>
+<text x="280" y="1094" font-size="11" text-anchor="middle" font-weight="normal" fill="#555" >（プログラムの0番）</text>
+<path d="M275,880 L275,995" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="275" cy="880" r="7" fill="#d32f2f"/>
+<circle cx="275" cy="1007" r="5" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/>
+<text x="284" y="1013" font-size="12" text-anchor="start" font-weight="bold" fill="#d32f2f" >VDD</text>
+<path d="M275,1125 L275,1260" fill="none" stroke="#222222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="275" cy="1260" r="7" fill="#222222"/>
+<circle cx="275" cy="1113" r="5" fill="#fff" stroke="#222222" stroke-width="2.5"/>
+<text x="284" y="1119" font-size="12" text-anchor="start" font-weight="bold" fill="#222" >GND</text>
+<circle cx="220" cy="1060" r="5" fill="#fff" stroke="#1565c0" stroke-width="2.5"/>
+<circle cx="340" cy="1060" r="5" fill="#fff" stroke="#1565c0" stroke-width="2.5"/>
+<text x="224" y="1046" font-size="11" text-anchor="start" font-weight="bold" fill="#1565c0" >DIN</text>
+<text x="336" y="1046" font-size="11" text-anchor="end" font-weight="bold" fill="#1565c0" >DOUT</text>
+<path d="M340,1060 L385,1060" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="385" y="995" width="120" height="130" rx="10" fill="#fff3e0" stroke="#ef6c00" stroke-width="3"/>
+<circle cx="445" cy="1039" r="18" fill="#ffcc80" stroke="#ef6c00" stroke-width="2"/>
+<text x="445" y="1045" font-size="18" text-anchor="middle" font-weight="bold" fill="#ef6c00" >2</text>
+<text x="445" y="1077" font-size="14" text-anchor="middle" font-weight="bold" fill="#222" >炎LED2</text>
+<text x="445" y="1094" font-size="11" text-anchor="middle" font-weight="normal" fill="#555" >（プログラムの1番）</text>
+<path d="M440,880 L440,995" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="440" cy="880" r="7" fill="#d32f2f"/>
+<circle cx="440" cy="1007" r="5" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/>
+<text x="449" y="1013" font-size="12" text-anchor="start" font-weight="bold" fill="#d32f2f" >VDD</text>
+<path d="M440,1125 L440,1260" fill="none" stroke="#222222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="440" cy="1260" r="7" fill="#222222"/>
+<circle cx="440" cy="1113" r="5" fill="#fff" stroke="#222222" stroke-width="2.5"/>
+<text x="449" y="1119" font-size="12" text-anchor="start" font-weight="bold" fill="#222" >GND</text>
+<circle cx="385" cy="1060" r="5" fill="#fff" stroke="#1565c0" stroke-width="2.5"/>
+<circle cx="505" cy="1060" r="5" fill="#fff" stroke="#1565c0" stroke-width="2.5"/>
+<text x="389" y="1046" font-size="11" text-anchor="start" font-weight="bold" fill="#1565c0" >DIN</text>
+<text x="501" y="1046" font-size="11" text-anchor="end" font-weight="bold" fill="#1565c0" >DOUT</text>
+<path d="M505,1060 L550,1060" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="550" y="995" width="120" height="130" rx="10" fill="#fff3e0" stroke="#ef6c00" stroke-width="3"/>
+<circle cx="610" cy="1039" r="18" fill="#ffcc80" stroke="#ef6c00" stroke-width="2"/>
+<text x="610" y="1045" font-size="18" text-anchor="middle" font-weight="bold" fill="#ef6c00" >3</text>
+<text x="610" y="1077" font-size="14" text-anchor="middle" font-weight="bold" fill="#222" >炎LED3</text>
+<text x="610" y="1094" font-size="11" text-anchor="middle" font-weight="normal" fill="#555" >（プログラムの2番）</text>
+<path d="M605,880 L605,995" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="605" cy="880" r="7" fill="#d32f2f"/>
+<circle cx="605" cy="1007" r="5" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/>
+<text x="614" y="1013" font-size="12" text-anchor="start" font-weight="bold" fill="#d32f2f" >VDD</text>
+<path d="M605,1125 L605,1260" fill="none" stroke="#222222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="605" cy="1260" r="7" fill="#222222"/>
+<circle cx="605" cy="1113" r="5" fill="#fff" stroke="#222222" stroke-width="2.5"/>
+<text x="614" y="1119" font-size="12" text-anchor="start" font-weight="bold" fill="#222" >GND</text>
+<circle cx="550" cy="1060" r="5" fill="#fff" stroke="#1565c0" stroke-width="2.5"/>
+<circle cx="670" cy="1060" r="5" fill="#fff" stroke="#1565c0" stroke-width="2.5"/>
+<text x="554" y="1046" font-size="11" text-anchor="start" font-weight="bold" fill="#1565c0" >DIN</text>
+<text x="666" y="1046" font-size="11" text-anchor="end" font-weight="bold" fill="#1565c0" >DOUT</text>
+<path d="M670,1060 L745,1060" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="745" y="995" width="120" height="130" rx="10" fill="#f3e5f5" stroke="#8e24aa" stroke-width="3"/>
+<circle cx="805" cy="1039" r="18" fill="#e1bee7" stroke="#8e24aa" stroke-width="2"/>
+<text x="805" y="1045" font-size="18" text-anchor="middle" font-weight="bold" fill="#8e24aa" >4</text>
+<text x="805" y="1077" font-size="14" text-anchor="middle" font-weight="bold" fill="#222" >本体LED4</text>
+<text x="805" y="1094" font-size="11" text-anchor="middle" font-weight="normal" fill="#555" >（プログラムの3番）</text>
+<path d="M800,880 L800,995" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="800" cy="880" r="7" fill="#d32f2f"/>
+<circle cx="800" cy="1007" r="5" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/>
+<text x="809" y="1013" font-size="12" text-anchor="start" font-weight="bold" fill="#d32f2f" >VDD</text>
+<path d="M800,1125 L800,1260" fill="none" stroke="#222222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="800" cy="1260" r="7" fill="#222222"/>
+<circle cx="800" cy="1113" r="5" fill="#fff" stroke="#222222" stroke-width="2.5"/>
+<text x="809" y="1119" font-size="12" text-anchor="start" font-weight="bold" fill="#222" >GND</text>
+<circle cx="745" cy="1060" r="5" fill="#fff" stroke="#1565c0" stroke-width="2.5"/>
+<circle cx="865" cy="1060" r="5" fill="#fff" stroke="#1565c0" stroke-width="2.5"/>
+<text x="749" y="1046" font-size="11" text-anchor="start" font-weight="bold" fill="#1565c0" >DIN</text>
+<text x="861" y="1046" font-size="11" text-anchor="end" font-weight="bold" fill="#1565c0" >DOUT</text>
+<text x="875" y="1065" font-size="13" text-anchor="start" font-weight="normal" fill="#c62828" >何も</text>
+<text x="875" y="1082" font-size="13" text-anchor="start" font-weight="normal" fill="#c62828" >つながない</text>
+<text x="385" y="955" font-size="1" text-anchor="start" font-weight="normal" fill="#222" ></text>
+<path d="M220,965 h450" stroke="#ef6c00" stroke-width="3"/>
+<text x="445" y="955" font-size="14" text-anchor="middle" font-weight="bold" fill="#ef6c00" >炎（エンジン3基）：ポッドのノズル真上に下向き</text>
+<path d="M745,965 h120" stroke="#8e24aa" stroke-width="3"/>
+<text x="815" y="937" font-size="14" text-anchor="start" font-weight="bold" fill="#8e24aa" >本体（窓の下の内壁）</text>
+<text x="815" y="955" font-size="14" text-anchor="start" font-weight="bold" fill="#8e24aa" >白い紙を照らす</text>
+<text x="707" y="1087" font-size="12" text-anchor="middle" font-weight="normal" fill="#1565c0" >ここは</text>
+<text x="707" y="1103" font-size="12" text-anchor="middle" font-weight="normal" fill="#1565c0" >長めの線</text>
+<text x="183" y="845" font-size="15" text-anchor="start" font-weight="bold" fill="#1565c0" >D2 → 330Ω → LED1のDIN（DOUT→次のDIN と数珠つなぎ）</text>
+<line x1="1290" y1="150" x2="1290" y2="1330" stroke="#ddd" stroke-width="2"/>
+<text x="1310" y="180" font-size="16" text-anchor="start" font-weight="bold" fill="#222" >① XIAO の実物のピン位置（部品面を上、USBを上に）</text>
+<rect x="1460" y="215" width="160" height="230" rx="12" fill="#e8f5e9" stroke="#2e7d32" stroke-width="3"/>
+<rect x="1510" y="201" width="60" height="26" rx="5" fill="#b0bec5" stroke="#546e7a" stroke-width="2"/>
+<text x="1540" y="333" font-size="18" text-anchor="middle" font-weight="bold" fill="#1b5e20" >XIAO</text>
+<text x="1540" y="355" font-size="15" text-anchor="middle" font-weight="bold" fill="#1b5e20" >RP2040</text>
+<circle cx="1460" cy="245" r="7" fill="#fff" stroke="#9e9e9e" stroke-width="2.5"/>
+<text x="1446" y="251" font-size="15" text-anchor="end" font-weight="normal" fill="#9e9e9e" >D0</text>
+<circle cx="1620" cy="245" r="7" fill="#d32f2f" stroke="#d32f2f" stroke-width="2.5"/>
+<text x="1634" y="251" font-size="15" text-anchor="start" font-weight="bold" fill="#d32f2f" >5V</text>
+<circle cx="1460" cy="275" r="7" fill="#00838f" stroke="#00838f" stroke-width="2.5"/>
+<text x="1446" y="281" font-size="15" text-anchor="end" font-weight="bold" fill="#00838f" >D1</text>
+<circle cx="1620" cy="275" r="7" fill="#222222" stroke="#222222" stroke-width="2.5"/>
+<text x="1634" y="281" font-size="15" text-anchor="start" font-weight="bold" fill="#222222" >GND</text>
+<circle cx="1460" cy="305" r="7" fill="#1565c0" stroke="#1565c0" stroke-width="2.5"/>
+<text x="1446" y="311" font-size="15" text-anchor="end" font-weight="bold" fill="#1565c0" >D2</text>
+<circle cx="1620" cy="305" r="7" fill="#fff" stroke="#9e9e9e" stroke-width="2.5"/>
+<text x="1634" y="311" font-size="15" text-anchor="start" font-weight="normal" fill="#9e9e9e" >3V3</text>
+<circle cx="1460" cy="335" r="7" fill="#7b1fa2" stroke="#7b1fa2" stroke-width="2.5"/>
+<text x="1446" y="341" font-size="15" text-anchor="end" font-weight="bold" fill="#7b1fa2" >D3</text>
+<circle cx="1620" cy="335" r="7" fill="#fff" stroke="#9e9e9e" stroke-width="2.5"/>
+<text x="1634" y="341" font-size="15" text-anchor="start" font-weight="normal" fill="#9e9e9e" >D10</text>
+<circle cx="1460" cy="365" r="7" fill="#fff" stroke="#9e9e9e" stroke-width="2.5"/>
+<text x="1446" y="371" font-size="15" text-anchor="end" font-weight="normal" fill="#9e9e9e" >D4</text>
+<circle cx="1620" cy="365" r="7" fill="#fff" stroke="#9e9e9e" stroke-width="2.5"/>
+<text x="1634" y="371" font-size="15" text-anchor="start" font-weight="normal" fill="#9e9e9e" >D9</text>
+<circle cx="1460" cy="395" r="7" fill="#fff" stroke="#9e9e9e" stroke-width="2.5"/>
+<text x="1446" y="401" font-size="15" text-anchor="end" font-weight="normal" fill="#9e9e9e" >D5</text>
+<circle cx="1620" cy="395" r="7" fill="#fff" stroke="#9e9e9e" stroke-width="2.5"/>
+<text x="1634" y="401" font-size="15" text-anchor="start" font-weight="normal" fill="#9e9e9e" >D8</text>
+<circle cx="1460" cy="425" r="7" fill="#ef6c00" stroke="#ef6c00" stroke-width="2.5"/>
+<text x="1446" y="431" font-size="15" text-anchor="end" font-weight="bold" fill="#ef6c00" >D6</text>
+<circle cx="1620" cy="425" r="7" fill="#2e7d32" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="1634" y="431" font-size="15" text-anchor="start" font-weight="bold" fill="#2e7d32" >D7</text>
+<text x="1310" y="480" font-size="14" text-anchor="start" font-weight="normal" fill="#555" >色つき＝使うピン。灰色は使わない（3V3にはつながない）。</text>
+<text x="1310" y="520" font-size="16" text-anchor="start" font-weight="bold" fill="#222" >② 抵抗の見分け方（色の帯）</text>
+<path d="M1310,560 L1420,560" fill="none" stroke="#9e9e9e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1330" y="547" width="70" height="26" rx="11" fill="#f3e0b5" stroke="#8d6e63" stroke-width="2"/>
+<rect x="1344" y="547" width="7" height="26" fill="#f57c00"/>
+<rect x="1357" y="547" width="7" height="26" fill="#f57c00"/>
+<rect x="1370" y="547" width="7" height="26" fill="#6d4c41"/>
+<rect x="1389" y="547" width="7" height="26" fill="#c9a227"/>
+<text x="1435" y="558" font-size="16" text-anchor="start" font-weight="bold" fill="#222" >330Ω　橙・橙・茶・金</text>
+<text x="1435" y="578" font-size="13" text-anchor="start" font-weight="normal" fill="#555" >1本：D2 と LED1 の間</text>
+<path d="M1310,622 L1420,622" fill="none" stroke="#9e9e9e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1330" y="609" width="70" height="26" rx="11" fill="#f3e0b5" stroke="#8d6e63" stroke-width="2"/>
+<rect x="1344" y="609" width="7" height="26" fill="#6d4c41"/>
+<rect x="1357" y="609" width="7" height="26" fill="#111"/>
+<rect x="1370" y="609" width="7" height="26" fill="#e53935"/>
+<rect x="1389" y="609" width="7" height="26" fill="#c9a227"/>
+<text x="1435" y="620" font-size="16" text-anchor="start" font-weight="bold" fill="#222" >1kΩ　茶・黒・赤・金</text>
+<text x="1435" y="640" font-size="13" text-anchor="start" font-weight="normal" fill="#555" >2本：D6–RX と BUSY–D3</text>
+<text x="1310" y="680" font-size="14" text-anchor="start" font-weight="normal" fill="#555" >抵抗に向きはない。どちら向きに付けてもよい。</text>
+<text x="1310" y="720" font-size="16" text-anchor="start" font-weight="bold" fill="#222" >③ LED（PL9823-F8）の4本の足</text>
+<path d="M1340,815 L1340,765 A40,40 0 0 1 1420,765 L1420,815 Z" fill="#fafafa" stroke="#757575" stroke-width="2.5"/>
+<rect x="1334" y="815" width="92" height="10" fill="#e0e0e0" stroke="#757575" stroke-width="2"/>
+<path d="M1350,825 L1350,885" fill="none" stroke="#9e9e9e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1350" y="905" font-size="12" text-anchor="middle" font-weight="bold" fill="#1565c0" >DIN</text>
+<path d="M1370,825 L1370,900" fill="none" stroke="#9e9e9e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1370" y="920" font-size="12" text-anchor="middle" font-weight="bold" fill="#d32f2f" >VDD</text>
+<path d="M1390,825 L1390,920" fill="none" stroke="#9e9e9e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1390" y="940" font-size="12" text-anchor="middle" font-weight="bold" fill="#222222" >GND</text>
+<path d="M1410,825 L1410,885" fill="none" stroke="#9e9e9e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1410" y="905" font-size="12" text-anchor="middle" font-weight="bold" fill="#1565c0" >DOUT</text>
+<text x="1470" y="770" font-size="14" text-anchor="start" font-weight="bold" fill="#222" >・一番長い足が GND</text>
+<text x="1470" y="794" font-size="14" text-anchor="start" font-weight="normal" fill="#222" >・2番目に長い足が VDD（5V）</text>
+<text x="1470" y="818" font-size="14" text-anchor="start" font-weight="normal" fill="#222" >・並びは DIN・VDD・GND・DOUT</text>
+<text x="1470" y="842" font-size="13" text-anchor="start" font-weight="normal" fill="#555" >　（秋月のデータシートで確認）</text>
+<text x="1470" y="866" font-size="14" text-anchor="start" font-weight="normal" fill="#c62828" >・逆につなぐと壊れることがある</text>
+<text x="1310" y="990" font-size="16" text-anchor="start" font-weight="bold" fill="#222" >④ 注意すること</text>
+<text x="1310" y="1022" font-size="14" text-anchor="start" font-weight="bold" fill="#c62828" >・USBで書き込むときは、</text>
+<text x="1324" y="1041" font-size="14" text-anchor="start" font-weight="bold" fill="#c62828" >必ず電源スイッチを OFF にする。</text>
+<text x="1310" y="1068" font-size="14" text-anchor="start" font-weight="bold" fill="#c62828" >・電池は単4を3本まで。</text>
+<text x="1324" y="1087" font-size="14" text-anchor="start" font-weight="bold" fill="#c62828" >4本は約6Vになり DFPlayer が壊れる。</text>
+<text x="1310" y="1114" font-size="14" text-anchor="start" font-weight="bold" fill="#c62828" >・コンデンサは長い足が＋、</text>
+<text x="1324" y="1133" font-size="14" text-anchor="start" font-weight="bold" fill="#c62828" >帯の側が−。逆につなぐと壊れる。</text>
+<text x="1310" y="1160" font-size="14" text-anchor="start" font-weight="bold" fill="#c62828" >・電源スイッチは中央の足と端の足1本だけ使う。</text>
+<text x="1324" y="1179" font-size="14" text-anchor="start" font-weight="bold" fill="#c62828" >接着剤がスイッチの中に入らないように。</text>
+<text x="1310" y="1206" font-size="14" text-anchor="start" font-weight="normal" fill="#333" >・DFPlayer 互換品はピンの位置が違うことがある。</text>
+<text x="1324" y="1225" font-size="14" text-anchor="start" font-weight="normal" fill="#333" >裏の印字の名前で合わせる。</text>
+<text x="1310" y="1252" font-size="14" text-anchor="start" font-weight="normal" fill="#333" >・図の部品の向き・並びは実物と違う。</text>
+<text x="1324" y="1271" font-size="14" text-anchor="start" font-weight="normal" fill="#333" >「どの名前のピン同士をつなぐか」を見る。</text>
+<text x="1310" y="1298" font-size="14" text-anchor="start" font-weight="normal" fill="#333" >・GND はすべて共通（電池−、XIAO、DFPlayer、</text>
+<text x="1324" y="1317" font-size="14" text-anchor="start" font-weight="normal" fill="#333" >LED×4、ボタンのC、コンデンサ−）。</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1ZDViZTJhZi02MmU4LTQ2YmUtYjk2Yy04NGY2ZTIyMDgzOTMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKujeZEHRZlkfOh+yYVnFooAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiNjY4MzI3YS0yYzE1LTRjNWEtODRhOS03Y2M5YTcyMTE2NWFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNohhljKyyWoP4ijTvkw4m0aQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggA5k4xoBXdPZS5GHZaLEXUvdIQIVkr8SuFI3G0mava1KkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMjhsQvRwd7AmAj8TulUR1cAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIF3WakL/+bjBM+WeFuFFnKttulyng5XnR9ygmqhq0sp0ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GZGUZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjVkNWJlMmFmLTYyZTgtNDZiZS1iOTZjLTg0ZjZlMjIwODM5My9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjk5MWQ3YTY1LTkyOGEtNDYxMy05ZjVjLWQxNmRhMTMzYzMwMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCADmTjGgFd09lLkYdlosRdS90hAhWSvxK4UjcbSZq9rUqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg5k3eL5XfXamOQO6omDwyy4zL/qXJ+Jl24DwGrT9Vf/aiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggfHewbegU/1AZE6HgEp9UZsv4Zg820Q/b/V11dNV7l4J0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQH7pXly4w0+cp4AnfJhXIlNt7QQOrf/IrqUL13qfNQT4JrjUoMU4vNLvm35yYm5U3gSGqenUgNdgdIZmMqY2ajI=</c2pa:manifest></metadata></svg>

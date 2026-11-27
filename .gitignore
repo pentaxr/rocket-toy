@@ -1,0 +1,9 @@
+# 3Dモデルの確認用（発注には使わない）
+models/stl/_assembly_flames.stl
+# Python
+__pycache__/
+*.pyc
+# OS
+.DS_Store
+Thumbs.db
+._*
